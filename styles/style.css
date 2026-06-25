@@ -1,0 +1,91 @@
+:root {
+	--gray: #e2d6d6;
+	--white: #fff;
+	--orange: #fead43;
+	--black: #2e2c2c;
+	--hover-digit: hsl(0, 1%, 55%);
+	--active-digit: hsl(0, 1%, 95%);
+	--hover-operator: hsl(32, 86%, 40%);
+	--active-operator: hsl(32, 86%, 70%);
+}
+
+
+body {
+	margin: 0;
+	font-weight: 400;
+	font-size: 9px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+}
+
+.main {
+	width: 30%;
+	height: 75%;
+	background-color: var(--black);
+	border-radius: 15px;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+
+.display input {
+	background-color: var(--gray);
+	border-radius: 15px 15px 0 0;
+	padding: 25px;
+	border: none;
+	width: 89.2%;
+	color: var(--white);
+}
+
+.display{
+	width: 100%;
+}
+
+.buttons {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.buttons button {
+	font-size: 25px;
+	transition: background-color 0.5s ease;
+}
+
+.digit-btn:hover {
+	background-color: var(--hover-digit);
+}
+
+.digit-btn:active {
+	background-color: var(--active-digit);
+}
+
+
+
+.digit-btn {
+	border-radius: 250px;
+	height: 80px;
+	width: 80px;
+	border: none;
+	background-color: var(--gray);
+	margin: 10px 5px;
+}
+
+.operator-btn {
+	border-radius: 250px;
+	height: 80px;
+	width: 80px;
+	border: none;
+	background-color: var(--orange);
+	margin: 10px 5px;
+	transition: background-color 0.5s ease;
+}
+
+.operator-btn:hover {
+	background-color: var(--hover-operator);
+}
+
+.operator-btn:active {
+	background-color: var(--active-operator);
+}
