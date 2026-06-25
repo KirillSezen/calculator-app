@@ -4,37 +4,38 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="/styles/style.css" type="text/css">
+	<script src="/scripts/main.js"></script>
 	<title>Calculator</title>
 </head>
 <body>
 	
 	<div class="main">
 
-		<div class="display">
+		<div  class="display">
 
-			<input type="text" readonly>
+			<input id="calculatorDisplay" type="text" readonly>
 
 		</div>
 
 		<div class="buttons">
 
-			<button class="operator-btn">+</button>
-			<button class="digit-btn">7</button>
-			<button class="digit-btn">8</button>
-			<button class="digit-btn">9</button>
-			<button class="operator-btn">-</button>
-			<button class="digit-btn">4</button>
-			<button class="digit-btn">5</button>
-			<button class="digit-btn">6</button>
-			<button class="operator-btn">*</button>
-			<button class="digit-btn">1</button>
-			<button class="digit-btn">2</button>
-			<button class="digit-btn">3</button>
-			<button class="operator-btn">/</button>
-			<button class="digit-btn">0</button>
-			<button class="digit-btn">.</button>
-			<button class="digit-btn">=</button>
-			<button class="operator-btn">C</button>
+			<button onclick="appendToDisplay('+')" class="operator-btn">+</button>
+			<button onclick="appendToDisplay('7')" class="digit-btn">7</button>
+			<button onclick="appendToDisplay('8')" class="digit-btn">8</button>
+			<button onclick="appendToDisplay('9')" class="digit-btn">9</button>
+			<button onclick="appendToDisplay('-')" class="operator-btn">-</button>
+			<button onclick="appendToDisplay('4')" class="digit-btn">4</button>
+			<button onclick="appendToDisplay('5')" class="digit-btn">5</button>
+			<button onclick="appendToDisplay('6')" class="digit-btn">6</button>
+			<button onclick="appendToDisplay('*')" class="operator-btn">*</button>
+			<button onclick="appendToDisplay('1')" class="digit-btn">1</button>
+			<button onclick="appendToDisplay('2')" class="digit-btn">2</button>
+			<button onclick="appendToDisplay('3')" class="digit-btn">3</button>
+			<button onclick="appendToDisplay('/')" class="operator-btn">/</button>
+			<button onclick="appendToDisplay('0')" class="digit-btn">0</button>
+			<button onclick="appendToDisplay('.')" class="digit-btn">.</button>
+			<button onclick="calculate()" class="digit-btn">=</button>
+			<button onclick="clearDisplay()" class="operator-btn">C</button>
 
 		</div>
 
